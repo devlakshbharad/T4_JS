@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p onclick="this.style.color='tomato';this.innerHTML='good bye'">welcome</p>
+    <p id="a1" onclick="fun(this,'how are you?')">Click me</p>
+    <script>
+        function fun(x,y){
+            x.innerHTML=y
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function regiser(){
+            let name;
+            while(name==="" || name===null || name===undefined){
+                name=prompt("enter the name")
+
+            }
+            let pass;
+            while(pass===undefined || pass===null || pass.length<8){
+                pass=prompt("enter the pass")
+        }
+        let cr=confirm("sure")
+        if(cr===true){
+            alert("registration done your name is"+name+"")
+        }
+        else{
+            alert("canceled")
+            return
+        }
+    }
+
+    </script>
+</head>
+<body>
+    <input type="button" onclick="regiser()" value="check">
+    
+</body>
+</html>

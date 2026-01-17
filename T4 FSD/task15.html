@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function fun(){
+            let ans=confirm("are you sure")
+            if(ans===true){
+                let name=prompt("enter the name","name")
+                let age=prompt("enter the age","age")
+                if(age>=18){
+                    alert("you are alligible")
+
+                }
+               else{
+                alert("you are not alligibe")
+                return
+               }
+            }
+            else{
+                alert("you are exiting")
+            }
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="click on it" onclick="fun()">
+    
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+    const students = [
+        { name: "alice", fsd_marks: 23 },
+        { name: "jay", fsd_marks: 24 }
+    ];
+
+    // Take input for each student
+    for (let student of students) {
+        let input = prompt(`Enter the FSD marks for ${student.name}`);
+
+        if (input === null || input.trim() === "" || isNaN(input)) {
+            alert("Invalid input");
+            continue;
+        }
+
+        student.fsd_marks = Number(input);
+    }
+
+    // Prepare summary
+    let summary = "";
+    for (let student of students) {
+        summary += `${student.name}: ${student.fsd_marks}\n`;
+    }
+
+    // Show final summary
+    alert(summary);
+</script>
+
+    
+</body>
+</html>

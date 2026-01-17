@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <p id="a"> hello</p>
+    <p class="b">hello1</p>
+    <p class="c">hello2</p>
+    <script>
+        function fun(){
+            document.getElementById("a").innerHTML="How are you"
+            let x=document.getElementsByClassName("b")
+            for(i=0;i<x.length;i++){
+                x[i].innerHTML="loop requires to change all inner html"
+            }
+            let y=document.getElementsByClassName("c")
+            y[0].innerHTML="yes itz a twooo......"
+        }
+    </script>
+</head>
+<body>
+    <input type="button" value="click" onclick="fun()"
+    
+</body>
+</html>

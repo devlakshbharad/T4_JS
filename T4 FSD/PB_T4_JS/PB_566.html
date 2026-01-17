@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button type="button" onclick="fun2()">submit</button>
+    <script>
+        function fun2(){
+            alert("welcome user")
+            let conf=confirm("are you ready")
+            if(conf){
+                let name=prompt("enter youyr name")
+                alert(`hello${name}`)
+                let age=prompt("enter the age")
+                if(age>18){
+                    alert("you are older")
+                }
+                else{
+                    alert("you are minor")
+                }
+            }
+            else{
+                alert("goodbye")
+                        }
+        }
+    </script>
+    
+</body>
+</html>

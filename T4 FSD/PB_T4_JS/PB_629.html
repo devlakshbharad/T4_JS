@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form-id" onsubmit="submit(event)"
+    style="padding: 15px;border:2px solid black">
+<input type="text" oninput="this.style.color='red'">
+<button type="submit">submit</button>
+
+    </form>
+    <button onclick="togglebg()">Toggle Background</button>
+    <script>
+        let isBlue=flase
+        function togglebg(){
+            const form=document.getElementById(form-id)
+            form.style.backgroundcolor=isBile?"white":"lightblue"
+        }
+        function submit(event){
+            event.preventDefault()
+            alert("form submitted sucessfully")
+        }
+    </script>
+    
+</body>
+</html>

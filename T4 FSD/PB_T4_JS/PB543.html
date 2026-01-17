@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+    //     function mul(n){
+    //         n1=n%10
+    //         n2=Math.floor(n/10)
+    //         let result=1
+    //         for(let i=1;i<=n1;i++){
+    //             result=result*n2
+    //         }
+    //         return result
+    //     }
+    //     let num=23
+    //    console.log(mul(num));
+    function f1(){
+        let user=prompt("enter the two number digit:")
+        if(isNaN(Number(user))){
+            alert("invalid")
+        }
+        let f1=Number(user[0])
+        let f2=Number(user[1])
+        console.log(Math.pow(f1,f2))
+
+    }
+    f1()
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  
+
+</head>
+<body>
+    <button type="button" onclick="fun1()">enter </button>
+       <script>
+function fun1() {
+    let username = "";
+
+    while (!username) {
+        username = prompt("Enter the username");
+    }
+
+    let password = "";
+
+    while (!password || password.length < 8) {
+        password = prompt("Enter the password (min 8 characters)");
+    }
+
+    let conf = confirm("Are you sure?");
+
+    if (!conf) {
+        alert("Cancelled");
+        return;
+    }
+
+    alert(`Username: ${username}
+Password: ${password}`);
+}
+</script>
+  
+
+</body>
+</html>

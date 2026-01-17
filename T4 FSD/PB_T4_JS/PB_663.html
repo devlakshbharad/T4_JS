@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return validate()">
+        <input type="text" id="t1">
+        <input type="password" id="t2">
+        <button type="submit">Login</button>
+
+    </form>
+    <script>
+        function validate(){
+            let u=document.getElementById("t1").value
+            let v=document.getElementById("t2").value
+            if(u==="" || v===""){
+                alert("field can't be blank")
+            }
+            if(!isNan(u[0])){
+                
+            }
+
+        }
+
+    </script>
+    
+</body>
+</html>
